@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://ai-v-male-firme-prakticky.netlify.app/sitemap.xml
